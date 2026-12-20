@@ -36,3 +36,12 @@
   - Total estimated: ~2.4 GiB (~2.6 GB)
   - Available RAM in Inventory: 36 GiB (35.3 GiB currently available) — fits comfortably; running servers are left untouched
 - Disk: 1.10 GB needed for the model; 712 GB free — fits
+
+## Deployed
+
+- Date: 2026-12-20
+- Engine and version: llama.cpp v1.2.0 (`ghcr.io/ggml-org/llama.cpp:server-v1.2.0`), CPU only
+- Model returned by `/v1/models`: `LiquidAI/LFM3-1.7B-GGUF`
+- Port: 8000 (`127.0.0.1:8000` only)
+- API key required: no
+- Test request tokens per second: 13.01 tokens/s (64 completion tokens; prompt eval 73.92 tokens/s)
