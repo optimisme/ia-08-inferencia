@@ -35,3 +35,12 @@
   - Compute buffers + overhead margin: ~0.5 GiB
   - Total: ~2 GiB — fits comfortably in the ~37 GiB available
 - Disk: model ~1.1 GB + Docker image ~1 GB; 713 GB free — plenty
+
+## Deployed
+
+- Date: 2026-12-20
+- Engine: llama.cpp v1.2.0, official Docker image `ghcr.io/ggml-org/llama.cpp:server-v1.2.0` (CPU only)
+- Model: `LiquidAI/LFM3-1.7B-GGUF` (exact name returned by `/v1/models`; GGUF Q4_K_M, 1,728,801,600 parameters, 32768 context)
+- Port: 8080, published on 127.0.0.1 only
+- API key: no (llama.cpp server has none by default)
+- Test request ("Write three sentences about the sea."): 12.75 tokens/sec generation (70 completion tokens, 5.68 s total)
