@@ -40,3 +40,14 @@
   - Total worst-case RAM: 1.024 + 0.69 + 1 = ~2.7 GiB, against 43.95 GiB available RAM (plenty of headroom)
   - Disk: model ~1.1 GB plus the llama.cpp CPU Docker image; 711 GB free, so it fits easily
   - No conflict with running services: port 8000 is free, and the running Ollama server (port 11434) has no models loaded and is left untouched
+
+## Deployed
+
+- Date: 2026-12-21
+- Engine and version: llama.cpp v1.2.0 (official CPU-only Docker image `ghcr.io/ggml-org/llama.cpp:server-v1.2.0`)
+- Model (`/v1/models` name): LiquidAI/LFM3-1.7B-GGUF
+- Port: 8000 (host `127.0.0.1:8000`)
+- API key required: no
+- Test prompt: "Write three sentences about the sea."
+- Throughput: 13.36 tokens/second (68 predicted tokens in 5013.714 ms, `timings.predicted_per_second`)
+- Reasoning: disabled and not present in the response (no `<think>` block and no `reasoning_content` field)
